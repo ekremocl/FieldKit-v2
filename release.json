@@ -1,10 +1,10 @@
 {
-  "versionCode": 116,
-  "versionName": "2.14",
-  "apkUrl": "https://github.com/ekremocl/Bar-Hesaplama-V2-Releases/releases/download/v2.14/Hydraulic-Pressure-Calculator-2.14.apk",
-  "sha256": "225f844eef46584e27badf2237018134d16f65968222c345fcae50182de156c1",
-  "releaseDate": "2026-12-08T09:23:00Z",
-  "releaseNotes": "Veri kaydı artık atomik ve kurtarılabilir; bozuk JSON korunur. Başarısız kaydetme kullanıcıya bildirilir ve belge silme işlemi güvenli sırayla yapılır.",
-  "releaseNotesEn": "Data storage is now atomic and recoverable; corrupt JSON is preserved. Save failures are reported, and document deletion follows a safer sequence.",
+  "versionCode": 117,
+  "versionName": "2.15",
+  "apkUrl": "https://github.com/ekremocl/Bar-Hesaplama-V2-Releases/releases/download/v2.15/Hydraulic-Pressure-Calculator-2.15.apk",
+  "sha256": "0b46c22252d83547142e35d802d9871550546b361ae0447e71a10e30d1c5b58f",
+  "releaseDate": "2026-12-08T09:43:10Z",
+  "releaseNotes": "M42 A/F 65 ve Gearbox C.H/Machine Frame seçildiğinde köprünün çıkarılması gerektiğini gösteren görselli güvenlik uyarısı eklendi.",
+  "releaseNotesEn": "Added an illustrated safety warning to remove the bridge when M42 A/F 65 and Gearbox C.H/Machine Frame are selected.",
   "minimumSupportedVersionCode": 0
 }
