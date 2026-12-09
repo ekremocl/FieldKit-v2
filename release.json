@@ -1,10 +1,10 @@
 {
-  "versionCode": 120,
-  "versionName": "2.18",
-  "apkUrl": "https://github.com/ekremocl/FieldKit-v2/releases/download/v2.18/FieldKit-2.18-test.apk",
-  "sha256": "b1cd786acb76888add14e3d2a78ea6cdc9218b15dc80c5fe9608e1390f12fd1c",
-  "releaseDate": "2026-12-09T21:16:07Z",
-  "releaseNotes": "FieldKit 2.18 test güncellemesi. Saha kaydetme/listeleme ve Malzeme Listesi arayüzü testi içindir. E-posta ile ekip erişimi için Firestore kuralları henüz canlıya dağıtılmamıştır.",
-  "releaseNotesEn": "FieldKit 2.18 test update for material-list site save/list and interface validation. Email team access requires Firestore rules that are not deployed yet.",
+  "versionCode": 121,
+  "versionName": "2.19",
+  "apkUrl": "https://github.com/ekremocl/FieldKit-v2/releases/download/v2.19/FieldKit-2.19.apk",
+  "sha256": "e33e929c59b4a2d94a3802ef33baa2f6c01fc2ab6eea55ca3bbbe250b5891c19",
+  "releaseDate": "2026-12-09T22:07:45Z",
+  "releaseNotes": "Malzeme Listesi kaldırıldı; diğer özellikler korundu.",
+  "releaseNotesEn": "Removed the Material List; other features remain unchanged.",
   "minimumSupportedVersionCode": 0
 }
