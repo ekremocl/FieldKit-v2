@@ -1,10 +1,10 @@
 {
-  "versionCode": 117,
-  "versionName": "2.15",
-  "apkUrl": "https://github.com/ekremocl/Bar-Hesaplama-V2-Releases/releases/download/v2.15/Hydraulic-Pressure-Calculator-2.15.apk",
-  "sha256": "0b46c22252d83547142e35d802d9871550546b361ae0447e71a10e30d1c5b58f",
-  "releaseDate": "2026-12-08T09:43:10Z",
-  "releaseNotes": "M42 A/F 65 ve Gearbox C.H/Machine Frame seçildiğinde köprünün çıkarılması gerektiğini gösteren görselli güvenlik uyarısı eklendi.",
-  "releaseNotesEn": "Added an illustrated safety warning to remove the bridge when M42 A/F 65 and Gearbox C.H/Machine Frame are selected.",
+  "versionCode": 118,
+  "versionName": "2.16",
+  "apkUrl": "https://github.com/ekremocl/Bar-Hesaplama-V2-Releases/releases/download/v2.16/Hydraulic-Pressure-Calculator-2.16.apk",
+  "sha256": "8d1a6e0ea1d5eb876882ad5f08266ffa712998f3c2c958b227ab15e3178b91ff",
+  "releaseDate": "2026-12-09T18:43:18Z",
+  "releaseNotes": "Firebase hesap ve kişisel notlar entegrasyonu dahil güncel sürüm.",
+  "releaseNotesEn": "Includes the current Firebase account and personal notes integration.",
   "minimumSupportedVersionCode": 0
 }
