@@ -1,10 +1,10 @@
 {
-  "versionCode": 121,
-  "versionName": "2.19",
-  "apkUrl": "https://github.com/ekremocl/FieldKit-v2/releases/download/v2.19/FieldKit-2.19.apk",
-  "sha256": "e33e929c59b4a2d94a3802ef33baa2f6c01fc2ab6eea55ca3bbbe250b5891c19",
-  "releaseDate": "2026-12-09T22:07:45Z",
-  "releaseNotes": "Malzeme Listesi kaldırıldı; diğer özellikler korundu.",
-  "releaseNotesEn": "Removed the Material List; other features remain unchanged.",
+  "versionCode": 122,
+  "versionName": "2.20",
+  "apkUrl": "https://github.com/ekremocl/FieldKit-v2/releases/download/v2.20/FieldKit-2.20.apk",
+  "sha256": "dd907aa56be397b4bbf14a6da425ac6183f7bbc2d6d9ae7b8ef7a0d53931db41",
+  "releaseDate": "2026-12-10T06:38:01Z",
+  "releaseNotes": "M42 A/F 65 ve Gearbox C.H/Machine Frame için görselli güvenlik uyarısı yeniden etkinleştirildi.",
+  "releaseNotesEn": "Restored the illustrated safety warning for M42 A/F 65 and Gearbox C.H/Machine Frame.",
   "minimumSupportedVersionCode": 0
 }
