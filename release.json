@@ -1,10 +1,10 @@
 {
-  "versionCode": 124,
-  "versionName": "2.22",
-  "apkUrl": "https://github.com/ekremocl/FieldKit-v2/releases/download/v2.22/FieldKit_V2.22.apk",
-  "sha256": "86b32199fefca8217402a4960249c92a36c193a022a8af01006994ff09b408e0",
-  "releaseDate": "2026-12-15T18:32:47Z",
-  "releaseNotes": "Seçili performans tablosu silinince hesaplama alanları temizlenir ve manuel hesaplamaya dönülür.",
-  "releaseNotesEn": "Deleting the selected performance table clears its values and returns the calculator to manual mode.",
+  "versionCode": 125,
+  "versionName": "2.23",
+  "apkUrl": "https://github.com/ekremocl/FieldKit-v2/releases/download/v2.23/FieldKit_V2.23.apk",
+  "sha256": "c7707f8808687ac5e72dfc9d1898eff1cc1c9e1fe1afb7e17f6272bf48f34058",
+  "releaseDate": "2026-12-15T19:22:30Z",
+  "releaseNotes": "Hamburger menüsü ve kategori açılır listeleri daha akıcı ve hızlı çalışacak şekilde iyileştirildi.",
+  "releaseNotesEn": "The navigation drawer and its expandable sections are now smoother and faster.",
   "minimumSupportedVersionCode": 0
 }
