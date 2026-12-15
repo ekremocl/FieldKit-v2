@@ -1,10 +1,10 @@
 {
-  "versionCode": 125,
-  "versionName": "2.23",
-  "apkUrl": "https://github.com/ekremocl/FieldKit-v2/releases/download/v2.23/FieldKit_V2.23.apk",
-  "sha256": "c7707f8808687ac5e72dfc9d1898eff1cc1c9e1fe1afb7e17f6272bf48f34058",
-  "releaseDate": "2026-12-15T19:22:30Z",
-  "releaseNotes": "Hamburger menüsü ve kategori açılır listeleri daha akıcı ve hızlı çalışacak şekilde iyileştirildi.",
-  "releaseNotesEn": "The navigation drawer and its expandable sections are now smoother and faster.",
+  "versionCode": 126,
+  "versionName": "2.24",
+  "apkUrl": "https://github.com/ekremocl/FieldKit-v2/releases/download/v2.24/FieldKit_V2.24.apk",
+  "sha256": "bae03f235d9d461ef257d008a36e5091bfd5c641cc071d478454c56537965b9f",
+  "releaseDate": "2026-12-15T19:33:31Z",
+  "releaseNotes": "Güncelleme uyarısı kapatıldıktan sonra uygulama yeniden açıldığında tekrar gösterilir.",
+  "releaseNotesEn": "The update prompt appears again whenever the app returns to the foreground.",
   "minimumSupportedVersionCode": 0
 }
