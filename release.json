@@ -1,10 +1,10 @@
 {
-  "versionCode": 135,
-  "versionName": "2.33",
-  "apkUrl": "https://github.com/ekremocl/FieldKit-v2/releases/download/v2.33/FieldKit_V2.33.apk",
-  "sha256": "d0902d93e2c846bfe6868bbe39aa6e42a06c70f0e6eb96084f5d24a6a2936fe3",
-  "releaseDate": "2026-12-18T20:51:56Z",
-  "releaseNotes": "Menü ikonları büyütülerek Hakkında simgesiyle aynı görsel boyuta getirildi; orijinal ikonlar korundu.",
-  "releaseNotesEn": "Increased the original menu icons to visually match the About icon.",
+  "versionCode": 136,
+  "versionName": "2.34",
+  "apkUrl": "https://github.com/ekremocl/FieldKit-v2/releases/download/v2.34/FieldKit_V2.34.apk",
+  "sha256": "98f827c05b96ecf445bb44afd9a57d57aab7c930adbae9912a26196a5f463230",
+  "releaseDate": "2026-12-18T21:02:50Z",
+  "releaseNotes": "Ana kategori ikonlarının büyük görünümü korundu; alt menü ikonları önceki 40dp boyutuna döndürüldü.",
+  "releaseNotesEn": "Kept larger main category icons and restored submenu icons to their previous 40dp size.",
   "minimumSupportedVersionCode": 0
 }
