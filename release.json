@@ -1,10 +1,10 @@
 {
-  "versionCode": 133,
-  "versionName": "2.31",
-  "apkUrl": "https://github.com/ekremocl/FieldKit-v2/releases/download/v2.31/FieldKit_V2.31.apk",
-  "sha256": "d0aa8cd73e56a764b522570c39335653a43c076982079897b7a1426077038d07",
-  "releaseDate": "2026-12-18T20:30:48Z",
-  "releaseNotes": "Hamburger menüsü referans tasarıma uygun lacivert ve turkuaz görsel stile geçirildi; tüm mevcut menü işlevleri ve hesaplama ekranı korundu.",
-  "releaseNotesEn": "Redesigned the hamburger menu in the requested navy and turquoise style while preserving menu actions and the calculator screen.",
+  "versionCode": 134,
+  "versionName": "2.32",
+  "apkUrl": "https://github.com/ekremocl/FieldKit-v2/releases/download/v2.32/FieldKit_V2.32.apk",
+  "sha256": "d6b9b0f5eaaa2b9a9bdb111aa75b1e46bb4910ff7bad1802e8b4edba2d4601d7",
+  "releaseDate": "2026-12-18T20:40:47Z",
+  "releaseNotes": "Menü görseli güncellendi; menüdeki mevcut orijinal ikon görselleri geri yüklendi ve kullanıldı.",
+  "releaseNotesEn": "Updated the menu visuals and restored its original icon artwork.",
   "minimumSupportedVersionCode": 0
 }
