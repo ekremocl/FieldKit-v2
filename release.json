@@ -1,10 +1,10 @@
 {
-  "versionCode": 126,
-  "versionName": "2.24",
-  "apkUrl": "https://github.com/ekremocl/FieldKit-v2/releases/download/v2.24/FieldKit_V2.24.apk",
-  "sha256": "bae03f235d9d461ef257d008a36e5091bfd5c641cc071d478454c56537965b9f",
-  "releaseDate": "2026-12-15T19:33:31Z",
-  "releaseNotes": "Güncelleme uyarısı kapatıldıktan sonra uygulama yeniden açıldığında tekrar gösterilir.",
-  "releaseNotesEn": "The update prompt appears again whenever the app returns to the foreground.",
+  "versionCode": 127,
+  "versionName": "2.25",
+  "apkUrl": "https://github.com/ekremocl/FieldKit-v2/releases/download/v2.25/FieldKit_V2.25.apk",
+  "sha256": "b46fea519c52d88e09930c0099f8dcb49c5d293b24833edc8272b17f04e10bd9",
+  "releaseDate": "2026-12-18T17:57:26Z",
+  "releaseNotes": "PDF Teknik Doküman Çevirici: cihaz içi ML Kit, onaylı ve isteğe bağlı LibreTranslate, Tesseract OCR ve kalıcı teknik terim sözlüğü.",
+  "releaseNotesEn": "PDF technical translator with on-device ML Kit, consent-based optional LibreTranslate, Tesseract OCR and a persistent technical glossary.",
   "minimumSupportedVersionCode": 0
 }
