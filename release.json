@@ -1,10 +1,10 @@
 {
-  "versionCode": 141,
-  "versionName": "2.39",
-  "apkUrl": "https://github.com/ekremocl/FieldKit-v2/releases/download/v2.39/FieldKit_V2.39.apk",
-  "sha256": "2855b1c610c1a780c753016a5dcc2685323e1934918f528f80856720e59b1338",
-  "releaseDate": "2026-12-18T22:14:01Z",
-  "releaseNotes": "Hakkında ünlem ikonu ana menü ikonlarıyla aynı görünür boyuta getirildi; drawer genişliği SIFIRLA butonunun hizasına ayarlandı.",
-  "releaseNotesEn": "Matched the About icon visible size to the other menu icons and aligned the drawer edge with the Reset button.",
+  "versionCode": 142,
+  "versionName": "2.40",
+  "apkUrl": "https://github.com/ekremocl/FieldKit-v2/releases/download/v2.40/FieldKit_V2.40.apk",
+  "sha256": "af88a7b658cd15b4eb8abcc785ff912b8437e17c30b952f090438694796ac41d",
+  "releaseDate": "2026-12-18T22:27:38Z",
+  "releaseNotes": "Drawer başlık görseli durum çubuğunun arkasına uzatıldı; üstteki karanlık şerit giderildi.",
+  "releaseNotesEn": "Extended the drawer header image behind the status bar to remove the dark strip.",
   "minimumSupportedVersionCode": 0
 }
