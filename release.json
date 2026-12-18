@@ -1,10 +1,10 @@
 {
-  "versionCode": 130,
-  "versionName": "2.28",
-  "apkUrl": "https://github.com/ekremocl/FieldKit-v2/releases/download/v2.28/FieldKit_V2.28.apk",
-  "sha256": "04ad3f7640b0fec61a48e3f59027fc3f8bf804145454d315f4421d16db6acf26",
-  "releaseDate": "2026-12-18T18:57:39Z",
-  "releaseNotes": "PDF çevirisinde paragraf bütünlüğü, teknik değer korunumu ve özgün PDF yerleşiminin korunması iyileştirildi.",
-  "releaseNotesEn": "Improved paragraph translation, protected technical-value checks, OCR block merging, and preservation of the original PDF layout.",
+  "versionCode": 131,
+  "versionName": "2.29",
+  "apkUrl": "https://github.com/ekremocl/FieldKit-v2/releases/download/v2.29/FieldKit_V2.29.apk",
+  "sha256": "c209e50ea8aaff58f74abeddc0d850b63f6d6946aa5f63cced61f138a6a22bc3",
+  "releaseDate": "2026-12-18T19:43:54Z",
+  "releaseNotes": "PDF çevirisinde Nordex ve Acciona marka adları korunuyor; metin kutusu hizası, kalın yazı ve özgün punto iyileştirildi.",
+  "releaseNotesEn": "PDF translation now preserves Nordex and Acciona brand names and improves text-box alignment, bold weight, and original font size.",
   "minimumSupportedVersionCode": 0
 }
