@@ -1,10 +1,10 @@
 {
-  "versionCode": 127,
-  "versionName": "2.25",
-  "apkUrl": "https://github.com/ekremocl/FieldKit-v2/releases/download/v2.25/FieldKit_V2.25.apk",
-  "sha256": "b46fea519c52d88e09930c0099f8dcb49c5d293b24833edc8272b17f04e10bd9",
-  "releaseDate": "2026-12-18T17:57:26Z",
-  "releaseNotes": "PDF Teknik Doküman Çevirici: cihaz içi ML Kit, onaylı ve isteğe bağlı LibreTranslate, Tesseract OCR ve kalıcı teknik terim sözlüğü.",
-  "releaseNotesEn": "PDF technical translator with on-device ML Kit, consent-based optional LibreTranslate, Tesseract OCR and a persistent technical glossary.",
+  "versionCode": 128,
+  "versionName": "2.26",
+  "apkUrl": "https://github.com/ekremocl/FieldKit-v2/releases/download/v2.26/FieldKit_V2.26.apk",
+  "sha256": "dd3f5f436289a81010920d55afac09439adb409229f5b392a8b26e795b6e985a",
+  "releaseDate": "2026-12-18T18:17:28Z",
+  "releaseNotes": "Ücretsiz ve anahtarsız LibreTranslate sunucuları otomatik bulunup bağlantı ve anahtarsız kullanım için sınanır. PDF metni yalnızca açık onaydan sonra gönderilir; sunucu yoksa ML Kit kullanılır.",
+  "releaseNotesEn": "Free keyless LibreTranslate servers are discovered and checked automatically. PDF text is sent only after explicit consent; ML Kit is used when no server is available.",
   "minimumSupportedVersionCode": 0
 }
