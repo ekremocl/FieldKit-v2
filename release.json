@@ -1,10 +1,10 @@
 {
-  "versionCode": 128,
-  "versionName": "2.26",
-  "apkUrl": "https://github.com/ekremocl/FieldKit-v2/releases/download/v2.26/FieldKit_V2.26.apk",
-  "sha256": "dd3f5f436289a81010920d55afac09439adb409229f5b392a8b26e795b6e985a",
-  "releaseDate": "2026-12-18T18:17:28Z",
-  "releaseNotes": "Ücretsiz ve anahtarsız LibreTranslate sunucuları otomatik bulunup bağlantı ve anahtarsız kullanım için sınanır. PDF metni yalnızca açık onaydan sonra gönderilir; sunucu yoksa ML Kit kullanılır.",
-  "releaseNotesEn": "Free keyless LibreTranslate servers are discovered and checked automatically. PDF text is sent only after explicit consent; ML Kit is used when no server is available.",
+  "versionCode": 129,
+  "versionName": "2.27",
+  "apkUrl": "https://github.com/ekremocl/FieldKit-v2/releases/download/v2.27/FieldKit_V2.27.apk",
+  "sha256": "9245a99251bea848af50a6798715c8fb70c31f0d51353326ea53c537222a5e8f",
+  "releaseDate": "2026-12-18T18:32:17Z",
+  "releaseNotes": "Çeviri, resmi ve güncel topluluk listelerindeki yakın zamanda anonim testi geçmiş anahtarsız sunucuları otomatik dener. Sunucular belgede kullanılmadan önce yeniden doğrulanır ve açık onay alınır; sunucu yoksa ML Kit kullanılır.",
+  "releaseNotesEn": "Translation now tries recently verified keyless servers from official and community lists, rechecks them before use, and asks before sending PDF text. ML Kit remains the fallback.",
   "minimumSupportedVersionCode": 0
 }
