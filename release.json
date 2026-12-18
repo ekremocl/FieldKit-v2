@@ -1,10 +1,10 @@
 {
-  "versionCode": 139,
-  "versionName": "2.37",
-  "apkUrl": "https://github.com/ekremocl/FieldKit-v2/releases/download/v2.37/FieldKit_V2.37.apk",
-  "sha256": "56e543324a7e8ce1ddb24833f84a7956a8d052460b1b076d05d64da93779fedf",
-  "releaseDate": "2026-12-18T21:49:33Z",
-  "releaseNotes": "Ana menü ünlem ikonu eşitlendi, PDF doküman ikonları küçültüldü, metinler tek satıra alındı; menü genişliği ve dalga konumu ayarlandı.",
-  "releaseNotesEn": "Matched the About icon, reduced PDF document icons, set text to one line, and adjusted drawer width and divider position.",
+  "versionCode": 140,
+  "versionName": "2.38",
+  "apkUrl": "https://github.com/ekremocl/FieldKit-v2/releases/download/v2.38/FieldKit_V2.38.apk",
+  "sha256": "b2cd9c62f11656fbc58ee435d0853f98338b4cc72e3a4285ca5eed2f6cc8922d",
+  "releaseDate": "2026-12-18T21:59:38Z",
+  "releaseNotes": "Son Açılan PDF’ler ve Hakkında ikonları diğer ana menü ikonlarıyla aynı boyuta alındı; kategori yazı boyutları eşitlendi.",
+  "releaseNotesEn": "Matched Recent PDFs and About icons to the other main menu icons and restored category text sizing.",
   "minimumSupportedVersionCode": 0
 }
