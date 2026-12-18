@@ -1,10 +1,10 @@
 {
-  "versionCode": 131,
-  "versionName": "2.29",
-  "apkUrl": "https://github.com/ekremocl/FieldKit-v2/releases/download/v2.29/FieldKit_V2.29.apk",
-  "sha256": "c209e50ea8aaff58f74abeddc0d850b63f6d6946aa5f63cced61f138a6a22bc3",
-  "releaseDate": "2026-12-18T19:43:54Z",
-  "releaseNotes": "PDF çevirisinde Nordex ve Acciona marka adları korunuyor; metin kutusu hizası, kalın yazı ve özgün punto iyileştirildi.",
-  "releaseNotesEn": "PDF translation now preserves Nordex and Acciona brand names and improves text-box alignment, bold weight, and original font size.",
+  "versionCode": 132,
+  "versionName": "2.30",
+  "apkUrl": "https://github.com/ekremocl/FieldKit-v2/releases/download/v2.30/FieldKit_V2.30.apk",
+  "sha256": "e8ce27b88656717b692fedce99f99b9d79acd016f3b0f2b044ce5053f7205cad",
+  "releaseDate": "2026-12-18T20:18:50Z",
+  "releaseNotes": "Hamburger menüde kategori satırları gecikmeden açılıyor; drawer etkileşimleri ve PDF satırları korundu.",
+  "releaseNotesEn": "Hamburger menu categories now expand without delayed row rendering while retaining drawer actions and PDF rows.",
   "minimumSupportedVersionCode": 0
 }
