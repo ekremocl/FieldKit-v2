@@ -1,10 +1,10 @@
 {
-  "versionCode": 136,
-  "versionName": "2.34",
-  "apkUrl": "https://github.com/ekremocl/FieldKit-v2/releases/download/v2.34/FieldKit_V2.34.apk",
-  "sha256": "98f827c05b96ecf445bb44afd9a57d57aab7c930adbae9912a26196a5f463230",
-  "releaseDate": "2026-12-18T21:02:50Z",
-  "releaseNotes": "Ana kategori ikonlarının büyük görünümü korundu; alt menü ikonları önceki 40dp boyutuna döndürüldü.",
-  "releaseNotesEn": "Kept larger main category icons and restored submenu icons to their previous 40dp size.",
+  "versionCode": 137,
+  "versionName": "2.35",
+  "apkUrl": "https://github.com/ekremocl/FieldKit-v2/releases/download/v2.35/FieldKit_V2.35.apk",
+  "sha256": "050340d5efb9e38dbb20a768b9e87eb2814da5454c6d4004dfdd9846f1bdeb2f",
+  "releaseDate": "2026-12-18T21:10:22Z",
+  "releaseNotes": "Son Açılan PDF’ler ana menü ikonu 40dp’ye ayarlandı; diğer menü ikonları korundu.",
+  "releaseNotesEn": "Set the Recent PDFs main menu icon to 40dp and kept the other menu icons unchanged.",
   "minimumSupportedVersionCode": 0
 }
