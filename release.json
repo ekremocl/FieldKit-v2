@@ -1,10 +1,10 @@
 {
-  "versionCode": 132,
-  "versionName": "2.30",
-  "apkUrl": "https://github.com/ekremocl/FieldKit-v2/releases/download/v2.30/FieldKit_V2.30.apk",
-  "sha256": "e8ce27b88656717b692fedce99f99b9d79acd016f3b0f2b044ce5053f7205cad",
-  "releaseDate": "2026-12-18T20:18:50Z",
-  "releaseNotes": "Hamburger menüde kategori satırları gecikmeden açılıyor; drawer etkileşimleri ve PDF satırları korundu.",
-  "releaseNotesEn": "Hamburger menu categories now expand without delayed row rendering while retaining drawer actions and PDF rows.",
+  "versionCode": 133,
+  "versionName": "2.31",
+  "apkUrl": "https://github.com/ekremocl/FieldKit-v2/releases/download/v2.31/FieldKit_V2.31.apk",
+  "sha256": "d0aa8cd73e56a764b522570c39335653a43c076982079897b7a1426077038d07",
+  "releaseDate": "2026-12-18T20:30:48Z",
+  "releaseNotes": "Hamburger menüsü referans tasarıma uygun lacivert ve turkuaz görsel stile geçirildi; tüm mevcut menü işlevleri ve hesaplama ekranı korundu.",
+  "releaseNotesEn": "Redesigned the hamburger menu in the requested navy and turquoise style while preserving menu actions and the calculator screen.",
   "minimumSupportedVersionCode": 0
 }
