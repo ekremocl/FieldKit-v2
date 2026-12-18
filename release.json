@@ -1,10 +1,10 @@
 {
-  "versionCode": 129,
-  "versionName": "2.27",
-  "apkUrl": "https://github.com/ekremocl/FieldKit-v2/releases/download/v2.27/FieldKit_V2.27.apk",
-  "sha256": "9245a99251bea848af50a6798715c8fb70c31f0d51353326ea53c537222a5e8f",
-  "releaseDate": "2026-12-18T18:32:17Z",
-  "releaseNotes": "Çeviri, resmi ve güncel topluluk listelerindeki yakın zamanda anonim testi geçmiş anahtarsız sunucuları otomatik dener. Sunucular belgede kullanılmadan önce yeniden doğrulanır ve açık onay alınır; sunucu yoksa ML Kit kullanılır.",
-  "releaseNotesEn": "Translation now tries recently verified keyless servers from official and community lists, rechecks them before use, and asks before sending PDF text. ML Kit remains the fallback.",
+  "versionCode": 130,
+  "versionName": "2.28",
+  "apkUrl": "https://github.com/ekremocl/FieldKit-v2/releases/download/v2.28/FieldKit_V2.28.apk",
+  "sha256": "04ad3f7640b0fec61a48e3f59027fc3f8bf804145454d315f4421d16db6acf26",
+  "releaseDate": "2026-12-18T18:57:39Z",
+  "releaseNotes": "PDF çevirisinde paragraf bütünlüğü, teknik değer korunumu ve özgün PDF yerleşiminin korunması iyileştirildi.",
+  "releaseNotesEn": "Improved paragraph translation, protected technical-value checks, OCR block merging, and preservation of the original PDF layout.",
   "minimumSupportedVersionCode": 0
 }
